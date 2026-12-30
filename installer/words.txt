@@ -1,0 +1,166 @@
+# The words of the setup, one block per language: NSIS' own name of the language, then `name = text`. {V} is the version.
+English
+free = Version {V}, free and open source
+hello = Every game, video and song on this PC plays at the loudness you pick once. Nothing blasts your ears, and your AirPods finally behave on Windows.
+yours = It installs for you only, without an administrator, and lives by the clock. You can remove it at any time, and every program gets its own volume back.
+install = Install
+done = Done
+stuck = The old version is still in use, so nothing was changed. Please close it by the clock and try again.
+away = Every program gets back the volume it had before. Windows' own volume goes down with it, so that nothing is suddenly loud. Turn it up again as you like.
+forget = Also delete my settings and what the fox has learned
+remove = Remove
+link = Every program at one loudness, and AirPods that behave
+Polish
+free = Wersja {V}, darmowa i otwarta
+hello = Każda gra, film i piosenka na tym komputerze gra z głośnością, którą wybierasz raz. Nic nie huknie ci w uszy, a AirPodsy wreszcie będą grzeczne w Windows.
+yours = Instaluje się tylko dla ciebie, bez administratora, i mieszka przy zegarze. Możesz ją usunąć w każdej chwili, a każdy program odzyska swoją głośność.
+install = Zainstaluj
+done = Gotowe
+stuck = Stara wersja nadal działa, więc nic nie zmieniono. Zamknij ją przy zegarze i spróbuj ponownie.
+away = Każdy program odzyska głośność, którą miał wcześniej. Razem z tym zejdzie suwak Windows, żeby nic nagle nie huknęło. Potem podgłośnij, jak chcesz.
+forget = Usuń też moje ustawienia i to, czego nauczył się lis
+remove = Usuń
+link = Każdy program z jedną głośnością i grzeczne AirPodsy
+German
+free = Version {V}, kostenlos und quelloffen
+hello = Jedes Spiel, Video und Lied auf diesem PC läuft in der Lautstärke, die du einmal wählst. Nichts dröhnt dir in die Ohren, und deine AirPods benehmen sich endlich unter Windows.
+yours = Es wird nur für dich installiert, ohne Administrator, und wohnt bei der Uhr. Du kannst es jederzeit entfernen, und jedes Programm bekommt seine eigene Lautstärke zurück.
+install = Installieren
+done = Fertig
+stuck = Die alte Version läuft noch, darum wurde nichts geändert. Bitte schließ sie bei der Uhr und versuch es nochmal.
+away = Jedes Programm bekommt die Lautstärke zurück, die es vorher hatte. Windows selbst wird dabei leiser, damit nichts plötzlich laut ist. Dreh es wieder auf, wie du magst.
+forget = Auch meine Einstellungen löschen und was der Fuchs gelernt hat
+remove = Entfernen
+link = Jedes Programm in einer Lautstärke, und AirPods, die sich benehmen
+French
+free = Version {V}, gratuite et open source
+hello = Chaque jeu, vidéo et chanson de ce PC joue au volume que tu choisis une fois. Plus rien ne t’explose les oreilles, et tes AirPods se tiennent enfin bien sous Windows.
+yours = Elle s’installe seulement pour toi, sans administrateur, et vit près de l’horloge. Tu peux la supprimer à tout moment, et chaque programme retrouve son propre volume.
+install = Installer
+done = Terminé
+stuck = L’ancienne version est encore ouverte, rien n’a donc été changé. Ferme-la près de l’horloge et réessaie.
+away = Chaque programme retrouve le volume qu’il avait avant. Le volume de Windows baisse en même temps, pour que rien ne soit soudain trop fort. Remonte-le comme tu veux.
+forget = Supprimer aussi mes réglages et ce que le renard a appris
+remove = Supprimer
+link = Chaque programme au même volume, et des AirPods qui se tiennent bien
+SpanishInternational
+free = Versión {V}, gratis y de código abierto
+hello = Cada juego, vídeo y canción de este PC suena al volumen que eliges una vez. Nada te revienta los oídos y tus AirPods por fin se portan bien en Windows.
+yours = Se instala solo para ti, sin administrador, y vive junto al reloj. Puedes quitarla cuando quieras, y cada programa recupera su propio volumen.
+install = Instalar
+done = Listo
+stuck = La versión anterior sigue abierta, así que no se ha cambiado nada. Ciérrala junto al reloj e inténtalo de nuevo.
+away = Cada programa recupera el volumen que tenía antes. El volumen de Windows baja a la vez, para que nada suene fuerte de golpe. Luego súbelo como quieras.
+forget = Borrar también mis ajustes y lo que ha aprendido el zorro
+remove = Quitar
+link = Cada programa al mismo volumen, y AirPods que se portan bien
+PortugueseBR
+free = Versão {V}, grátis e de código aberto
+hello = Cada jogo, vídeo e música neste PC toca no volume que você escolhe uma vez. Nada estoura nos seus ouvidos, e seus AirPods finalmente se comportam no Windows.
+yours = Ele é instalado só para você, sem administrador, e mora perto do relógio. Você pode remover quando quiser, e cada programa recupera o próprio volume.
+install = Instalar
+done = Pronto
+stuck = A versão antiga ainda está aberta, então nada foi mudado. Feche-a perto do relógio e tente de novo.
+away = Cada programa recupera o volume que tinha antes. O volume do Windows baixa junto, para que nada fique alto de repente. Depois aumente como quiser.
+forget = Apagar também meus ajustes e o que a raposa aprendeu
+remove = Remover
+link = Cada programa no mesmo volume, e AirPods que se comportam
+Italian
+free = Versione {V}, gratuita e open source
+hello = Ogni gioco, video e canzone su questo PC suona al volume che scegli una volta. Niente ti esplode nelle orecchie, e i tuoi AirPods finalmente si comportano bene su Windows.
+yours = Si installa solo per te, senza amministratore, e vive vicino all’orologio. Puoi rimuoverla quando vuoi, e ogni programma riavrà il suo volume.
+install = Installa
+done = Fatto
+stuck = La vecchia versione è ancora aperta, quindi non è cambiato nulla. Chiudila vicino all’orologio e riprova.
+away = Ogni programma riavrà il volume che aveva prima. Insieme si abbassa il volume di Windows, così niente è forte all’improvviso. Poi rialzalo come vuoi.
+forget = Elimina anche le mie impostazioni e ciò che la volpe ha imparato
+remove = Rimuovi
+link = Ogni programma allo stesso volume, e AirPods che si comportano bene
+Dutch
+free = Versie {V}, gratis en open source
+hello = Elke game, video en elk liedje op deze pc speelt op het volume dat je één keer kiest. Niets knalt in je oren, en je AirPods gedragen zich eindelijk op Windows.
+yours = Het wordt alleen voor jou geïnstalleerd, zonder beheerder, en woont bij de klok. Je kunt het altijd verwijderen, en elk programma krijgt zijn eigen volume terug.
+install = Installeren
+done = Klaar
+stuck = De oude versie staat nog open, dus er is niets veranderd. Sluit hem bij de klok en probeer het opnieuw.
+away = Elk programma krijgt het volume terug dat het eerst had. Het volume van Windows gaat mee omlaag, zodat niets ineens hard is. Zet het daarna hoger zoals je wilt.
+forget = Verwijder ook mijn instellingen en wat de vos heeft geleerd
+remove = Verwijderen
+link = Elk programma op één volume, en AirPods die zich gedragen
+Czech
+free = Verze {V}, zdarma a s otevřeným kódem
+hello = Každá hra, video i písnička na tomto počítači hraje tak hlasitě, jak si jednou vybereš. Nic ti nevypálí do uší a tvoje AirPods se ve Windows konečně chovají slušně.
+yours = Nainstaluje se jen pro tebe, bez správce, a bydlí u hodin. Odebrat ji můžeš kdykoli a každý program dostane zpátky svou hlasitost.
+install = Nainstalovat
+done = Hotovo
+stuck = Stará verze ještě běží, takže se nic nezměnilo. Zavři ji u hodin a zkus to znovu.
+away = Každý program dostane zpátky hlasitost, kterou měl předtím. Hlasitost Windows se přitom sníží, aby nic nebylo najednou hlasité. Pak si ji zesil, jak chceš.
+forget = Smazat i moje nastavení a to, co se lišák naučil
+remove = Odebrat
+link = Každý program stejně hlasitě a AirPods, které se chovají slušně
+Turkish
+free = Sürüm {V}, ücretsiz ve açık kaynak
+hello = Bu bilgisayardaki her oyun, video ve şarkı, bir kez seçtiğin ses seviyesinde çalar. Kulağında hiçbir şey patlamaz ve AirPods’un Windows’ta sonunda uslu durur.
+yours = Yalnızca senin için, yönetici olmadan kurulur ve saatin yanında yaşar. İstediğin zaman kaldırabilirsin, her program kendi sesini geri alır.
+install = Kur
+done = Tamam
+stuck = Eski sürüm hâlâ açık, bu yüzden hiçbir şey değişmedi. Onu saatin yanından kapat ve tekrar dene.
+away = Her program önceki sesini geri alır. Hiçbir şey birden yüksek çıkmasın diye Windows’un sesi de birlikte kısılır. Sonra istediğin gibi aç.
+forget = Ayarlarımı ve tilkinin öğrendiklerini de sil
+remove = Kaldır
+link = Her program aynı seste ve uslu duran AirPods
+Ukrainian
+free = Версія {V}, безкоштовна й відкрита
+hello = Кожна гра, відео й пісня на цьому ПК звучить із гучністю, яку ти обираєш один раз. Ніщо не б’є по вухах, а твої AirPods нарешті поводяться чемно у Windows.
+yours = Встановлюється лише для тебе, без адміністратора, і живе біля годинника. Видалити можна будь-коли, і кожна програма отримає свою гучність назад.
+install = Встановити
+done = Готово
+stuck = Стара версія ще працює, тому нічого не змінено. Закрий її біля годинника й спробуй ще раз.
+away = Кожна програма отримає гучність, яку мала раніше. Разом із цим зменшиться гучність Windows, щоб ніщо раптом не загриміло. Потім зроби гучніше, як захочеш.
+forget = Видалити також мої налаштування й усе, чого навчився лис
+remove = Видалити
+link = Кожна програма з однією гучністю та чемні AirPods
+Russian
+free = Версия {V}, бесплатная и открытая
+hello = Каждая игра, видео и песня на этом ПК звучит с громкостью, которую ты выбираешь один раз. Ничто не бьёт по ушам, а твои AirPods наконец ведут себя прилично в Windows.
+yours = Устанавливается только для тебя, без администратора, и живёт у часов. Удалить можно в любой момент, и каждая программа получит свою громкость обратно.
+install = Установить
+done = Готово
+stuck = Старая версия ещё работает, поэтому ничего не изменилось. Закрой её у часов и попробуй ещё раз.
+away = Каждая программа получит громкость, которая была раньше. Вместе с этим уменьшится громкость Windows, чтобы ничто вдруг не загремело. Потом сделай громче, как захочешь.
+forget = Удалить также мои настройки и всё, чему научился лис
+remove = Удалить
+link = Каждая программа с одной громкостью и послушные AirPods
+Japanese
+free = バージョン {V}、無料でオープンソース
+hello = このPCのゲーム、動画、音楽が、一度選んだ音量でそろって流れます。耳に突然の大音量は来ません。AirPodsもWindowsでやっといい子になります。
+yours = 管理者なしで、あなただけのためにインストールされ、時計のそばに住みます。いつでも削除でき、どのプログラムも元の音量に戻ります。
+install = インストール
+done = 完了
+stuck = 古いバージョンがまだ動いているため、何も変更していません。時計のそばで閉じて、もう一度試してください。
+away = どのプログラムも前の音量に戻ります。突然大きな音にならないよう、Windowsの音量も一緒に下がります。あとで好きなだけ上げてください。
+forget = 設定とキツネが覚えたことも削除する
+remove = 削除
+link = すべてのプログラムを同じ音量に、AirPodsもいい子に
+Korean
+free = 버전 {V}, 무료 오픈 소스
+hello = 이 PC의 모든 게임, 동영상, 음악이 한 번 고른 음량으로 나와요. 귀에 갑자기 큰 소리가 터지지 않고, AirPods도 Windows에서 드디어 말을 잘 들어요.
+yours = 관리자 없이 나만을 위해 설치되고 시계 옆에 살아요. 언제든 지울 수 있고, 모든 프로그램이 원래 음량을 되찾아요.
+install = 설치
+done = 완료
+stuck = 이전 버전이 아직 실행 중이라 아무것도 바꾸지 않았어요. 시계 옆에서 닫고 다시 해 보세요.
+away = 모든 프로그램이 이전 음량을 되찾아요. 갑자기 커지지 않도록 Windows 음량도 함께 내려가요. 그다음 원하는 만큼 올리세요.
+forget = 내 설정과 여우가 배운 것도 삭제
+remove = 제거
+link = 모든 프로그램을 같은 음량으로, 말 잘 듣는 AirPods
+SimpChinese
+free = 版本 {V}，免费且开源
+hello = 这台电脑上的每个游戏、视频和歌曲，都按你选一次的音量播放。不会再有突然的巨响，你的 AirPods 在 Windows 上也终于听话了。
+yours = 只为你安装，不需要管理员，就住在时钟旁边。随时可以删除，每个程序都会恢复自己的音量。
+install = 安装
+done = 完成
+stuck = 旧版本还在运行，所以什么都没有改动。请在时钟旁边关闭它，然后再试一次。
+away = 每个程序都会恢复以前的音量。Windows 的音量会同时调低，免得突然很响。之后你可以随意调高。
+forget = 同时删除我的设置和狐狸学到的东西
+remove = 删除
+link = 每个程序同样的音量，还有听话的 AirPods

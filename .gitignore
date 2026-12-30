@@ -1,0 +1,8 @@
+/target/
+/targets/
+/try/
+**/target/
+*.log
+Thumbs.db
+/.claude/
+*.stackdump

@@ -1,0 +1,16 @@
+[package]
+name = "kit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+base.workspace = true
+windows.workspace = true
+windows-core.workspace = true
+accesskit.workspace = true
+serde_json.workspace = true
+accesskit_windows.workspace = true
+
+[lints]
+workspace = true

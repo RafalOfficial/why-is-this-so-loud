@@ -1,0 +1,21 @@
+name: Something doesn't work
+description: A program is too loud or too quiet, the AirPods misbehave, a window looks wrong
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: Firefox gets very quiet after every ad, and comes back only after a minute.
+    validations:
+      required: true
+  - type: input
+    id: with
+    attributes:
+      label: Which program or headphones?
+      placeholder: Firefox, AirPods Pro 2
+  - type: textarea
+    id: report
+    attributes:
+      label: The report
+      description: Settings > Checks > Save a report. It has no names, no addresses and no titles. Have a look before you paste it.
+      render: text

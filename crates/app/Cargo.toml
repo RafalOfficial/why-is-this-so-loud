@@ -1,0 +1,34 @@
+[package]
+name = "why-is-this-so-loud"
+description = "One limit for every program, and AirPods that behave on Windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+build = "build.rs"
+
+[features]
+default = ["loud", "pods", "sound", "media"]
+# The test switch and the test door. Never part of a release.
+lab = []
+# The real parts. Without one of them a made-up one takes its place, also while somebody is working on it.
+loud = ["dep:loud"]
+pods = ["dep:pods"]
+sound = ["dep:sound"]
+media = ["dep:media"]
+
+[dependencies]
+base.workspace = true
+kit.workspace = true
+face.workspace = true
+loud = { workspace = true, optional = true }
+pods = { workspace = true, optional = true }
+sound = { workspace = true, optional = true }
+media = { workspace = true, optional = true }
+windows.workspace = true
+windows-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
